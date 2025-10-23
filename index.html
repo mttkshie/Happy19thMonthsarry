@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy 19th Monthsarry ❤️</title>
+    <meta name="description" content="A special celebration of 19 amazing months together" />
+    <meta name="author" content="With Love" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #eebdff 0%, #f1c6ff 50%, #eebdff 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 1rem;
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Floating Hearts */
+        .heart {
+            position: absolute;
+            color: #e91e63;
+            opacity: 0.3;
+            pointer-events: none;
+            animation: floatUp 4s ease-in-out forwards;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 1;
+            }
+
+            100% {
+                transform: translateY(-100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Header Section */
+        .header {
+            text-align: center;
+            margin-bottom: 4rem;
+            animation: fadeIn 1s ease-out;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: linear-gradient(135deg, #e91e63, #d81b60, #ba68c8);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.125rem;
+            margin-bottom: 1rem;
+            box-shadow: 0 10px 30px rgba(233, 30, 99, 0.3);
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, #e91e63, #d81b60, #ba68c8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1.5rem;
+            animation: pulse 3s ease-in-out infinite;
+        }
+
+        .subtitle {
+            font-size: 1.25rem;
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            /* ensures the image fills the box nicely */
+            display: block;
+            border-radius: 1rem;
+        }
+
+        /* Main Message Card */
+        .main-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border-radius: 2rem;
+            padding: 3rem;
+            margin-bottom: 4rem;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            border: 2px solid rgba(233, 30, 99, 0.2);
+            animation: slideUp 1.2s ease-out;
+        }
+
+        .main-card h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            color: #e91e63;
+            margin-bottom: 2rem;
+        }
+
+        .main-card p {
+            font-size: 1.125rem;
+            color: #444;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .highlight {
+            font-weight: bold;
+            color: #e91e63;
+        }
+
+        .love-declaration {
+            text-align: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #e91e63;
+            margin-top: 2rem;
+        }
+
+        /* Photo Frames Section */
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: bold;
+            text-align: center;
+            color: #e91e63;
+            margin-bottom: 3rem;
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .photo-frame {
+            aspect-ratio: 1;
+            background: linear-gradient(135deg, rgba(233, 30, 99, 0.1), rgba(255, 193, 7, 0.1));
+            border-radius: 1rem;
+            border: 4px solid white;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            animation: fadeInDelayed 0.8s ease-out forwards;
+            opacity: 0;
+        }
+
+        .photo-frame:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .photo-frame:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+
+        .photo-frame:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .photo-frame:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+
+        .photo-frame:nth-child(4) {
+            animation-delay: 0.4s;
+        }
+
+        .photo-frame:nth-child(5) {
+            animation-delay: 0.5s;
+        }
+
+        .photo-frame:nth-child(6) {
+            animation-delay: 0.6s;
+        }
+
+        .photo-placeholder {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .photo-placeholder svg {
+            width: 3rem;
+            height: 3rem;
+            margin-bottom: 1rem;
+            color: rgba(233, 30, 99, 0.4);
+        }
+
+        /* Decorative corners */
+        .corner {
+            position: absolute;
+            width: 1.5rem;
+            height: 1.5rem;
+            border-color: #ffc107;
+        }
+
+        .corner-tl {
+            top: 0.5rem;
+            left: 0.5rem;
+            border-top: 2px solid;
+            border-left: 2px solid;
+        }
+
+        .corner-tr {
+            top: 0.5rem;
+            right: 0.5rem;
+            border-top: 2px solid;
+            border-right: 2px solid;
+        }
+
+        .corner-bl {
+            bottom: 0.5rem;
+            left: 0.5rem;
+            border-bottom: 2px solid;
+            border-left: 2px solid;
+        }
+
+        .corner-br {
+            bottom: 0.5rem;
+            right: 0.5rem;
+            border-bottom: 2px solid;
+            border-right: 2px solid;
+        }
+
+        /* Love Messages */
+        .messages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 4rem;
+        }
+
+        .message-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(10px);
+            border-radius: 1rem;
+            padding: 1.5rem;
+            border: 1px solid rgba(233, 30, 99, 0.2);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            display: flex;
+            gap: 1rem;
+            align-items: start;
+            transition: all 0.3s ease;
+            animation: fadeInDelayed 0.8s ease-out forwards;
+            opacity: 0;
+        }
+
+        .message-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .message-card:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+
+        .message-card:nth-child(2) {
+            animation-delay: 0.15s;
+        }
+
+        .message-card:nth-child(3) {
+            animation-delay: 0.2s;
+        }
+
+        .message-card:nth-child(4) {
+            animation-delay: 0.25s;
+        }
+
+        .message-card:nth-child(5) {
+            animation-delay: 0.3s;
+        }
+
+        .message-card:nth-child(6) {
+            animation-delay: 0.35s;
+        }
+
+        .message-card:nth-child(7) {
+            animation-delay: 0.4s;
+        }
+
+        .message-card:nth-child(8) {
+            animation-delay: 0.45s;
+        }
+
+        .message-icon {
+            width: 1.5rem;
+            height: 1.5rem;
+            color: #e91e63;
+            flex-shrink: 0;
+            margin-top: 0.25rem;
+        }
+
+        .message-text {
+            font-size: 1.125rem;
+            color: #444;
+        }
+
+        /* Footer */
+        .footer-card {
+            background: linear-gradient(135deg, #e91e63, #d81b60, #ba68c8);
+            color: white;
+            border-radius: 2rem;
+            padding: 3rem;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(233, 30, 99, 0.4);
+            animation: pulse 3s ease-in-out infinite;
+        }
+
+        .footer-card h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer-card p {
+            font-size: 1.25rem;
+            opacity: 0.95;
+            line-height: 1.8;
+        }
+
+        .heart-group {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .heart-bounce {
+            width: 2rem;
+            height: 2rem;
+            animation: bounce 1s ease-in-out infinite;
+        }
+
+        .heart-bounce:nth-child(2) {
+            animation-delay: 0.1s;
+        }
+
+        .heart-bounce:nth-child(3) {
+            animation-delay: 0.2s;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInDelayed {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.8;
+            }
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .main-card {
+                padding: 2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .photo-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .messages-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="hearts-container"></div>
+
+    <div class="container">
+        <!-- Header Section -->
+        <div class="header">
+            <div class="badge">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+                <span>19 Months</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+            </div>
+            <h1>Happy 19th Monthsarry!</h1>
+            <p class="subtitle">
+                To the most amazing person in my life. Every day with you is a gift, and I cherish every single moment
+                we share together.
+            </p>
+        </div>
+
+        <!-- Main Message -->
+        <div class="main-card">
+            <h2>My Dearest, Bebe KC</h2>
+            <p>
+                Everyday I am sooo <span class="highlight">proud of you</span> mahal ko and everything you've
+                accomplished.
+                Life may be tough, but I know we got this together. We can do this together bebe.
+            </p>
+            <p>
+                Araw-araw, I'm <span class="highlight">grateful and happy</span> to have you by my side.
+                You bring so much light, laughter, and love into my world.
+            </p>
+            <p>
+                Your strength inspires me, your kindness touches my heart, and your love completes me.
+                You are not just my partner, you are my <span class="highlight">best friend</span>,
+                my <span class="highlight">my whole life</span>, and my <span class="highlight">soulmate</span>.
+            </p>
+            <p class="love-declaration">
+                I love you more than words can express ❤️
+            </p>
+        </div>
+
+        <!-- Photo Frames Section -->
+        <h2 class="section-title">Our Beautiful Memories This Month!</h2>
+        <div class="photo-grid">
+            <div class="photo-frame">
+                <img src="1.jpg" alt="Memory 1" class="photo-img" />
+                <small>Memory #1</small>
+                <div class="corner corner-tl"></div>
+                <div class="corner corner-tr"></div>
+                <div class="corner corner-bl"></div>
+                <div class="corner corner-br"></div>
+            </div>
+            <div class="photo-frame">
+                <img src="2.jpg" alt="Memory 2" class="photo-img" />
+                <small>Memory #2</small>
+                <div class="corner corner-tl"></div>
+                <div class="corner corner-tr"></div>
+                <div class="corner corner-bl"></div>
+                <div class="corner corner-br"></div>
+            </div>
+            <div class="photo-frame">
+                <img src="3.jpg" alt="Memory 3" class="photo-img" />
+                <small>Memory #3</small>
+                <div class="corner corner-tl"></div>
+                <div class="corner corner-tr"></div>
+                <div class="corner corner-bl"></div>
+                <div class="corner corner-br"></div>
+            </div>
+            <div class="photo-frame">
+                <img src="4.jpg" alt="Memory 4" class="photo-img" />
+                <small>Memory #4</small>
+                <div class="corner corner-tl"></div>
+                <div class="corner corner-tr"></div>
+                <div class="corner corner-bl"></div>
+                <div class="corner corner-br"></div>
+            </div>
+            <div class="photo-frame">
+                <img src="5.jpg" alt="Memory 5" class="photo-img" />
+                <small>Memory #5</small>
+                <div class="corner corner-tl"></div>
+                <div class="corner corner-tr"></div>
+                <div class="corner corner-bl"></div>
+                <div class="corner corner-br"></div>
+            </div>
+            <div class="photo-frame">
+                <img src="6.jpg" alt="Memory 6" class="photo-img" />
+                <small>Memory #6</small>
+                <div class="corner corner-tl"></div>
+                <div class="corner corner-tr"></div>
+                <div class="corner corner-bl"></div>
+                <div class="corner corner-br"></div>
+            </div>
+        </div>
+
+        <!-- Love Messages -->
+        <h2 class="section-title">Why I Love You So Much</h2>
+        <div class="messages-grid">
+            <div class="message-card">
+                <svg class="message-icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+                <p class="message-text">I am so proud of everything you do</p>
+            </div>
+            <div class="message-card">
+                <svg class="message-icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+                <p class="message-text">You make every day brighter</p>
+            </div>
+            <div class="message-card">
+                <svg class="message-icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+                <p class="message-text">Your smile lights up my world</p>
+            </div>
+            <div class="message-card">
+                <svg class="message-icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+                <p class="message-text">I am the luckiest person to have you</p>
+            </div>
+            <div class="message-card">
+                <svg class="message-icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+                <p class="message-text">Every moment with you is a treasure</p>
+            </div>
+            <div class="message-card">
+                <svg class="message-icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+                <p class="message-text">You inspire me to be better</p>
+            </div>
+            <div class="message-card">
+                <svg class="message-icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+                <p class="message-text">Thank you for being my everything</p>
+            </div>
+            <div class="message-card">
+                <svg class="message-icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+                <p class="message-text">Here is to many more months together</p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer-card">
+            <h3>Forever & Always</h3>
+            <p>
+                Here is to celebrating 19 amazing months and looking forward to countless more.
+                SOOO HAPPY TO BE WITH YOU MAHAL KO!!!
+                I LOVE YOU SO MUCH HEHE
+                MWAAAAMWAAAA!
+            </p>
+            <div class="heart-group">
+                <svg class="heart-bounce" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+                <svg class="heart-bounce" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+                <svg class="heart-bounce" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Floating hearts animation
+        const heartsContainer = document.getElementById('hearts-container');
+
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.bottom = '-20px';
+            heart.style.fontSize = (Math.random() * 20 + 20) + 'px';
+            heart.style.animationDuration = (Math.random() * 2 + 3) + 's';
+
+            heartsContainer.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 4000);
+        }
+
+        // Create hearts periodically
+        setInterval(createHeart, 800);
+    </script>
+</body>
+
+</html>
